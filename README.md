@@ -1,4 +1,4 @@
-# 🛡️ Home SOC Lab | Threat Detection & Incident Response
+# 🛡️ Fail2Ban | Detecção de Ameaças e Bloqueio 
 
 ![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian)
 ![Linux](https://img.shields.io/badge/Linux-Server-FCC624)
