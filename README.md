@@ -10,6 +10,8 @@
 
 Este projeto consiste na implementação de um laboratório doméstico de operações de segurança, utilizando um servidor físico com Debian GNU/Linux 13 (Trixie) e apenas 2 GB de memória RAM.
 
+O projeto foi desenvolvido com foco no aprimoramento de conhecimentos práticos em segurança e administração de sistemas Linux, redes TCP/IP e análise de logs.
+
 ## 🎯 Objetivos
 
 - Implementar mecanismos de detecção de ameaças.
