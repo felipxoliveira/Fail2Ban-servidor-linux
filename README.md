@@ -317,9 +317,6 @@ O relatório inclui:
 - Linha do tempo.
 - Ações de contenção.
 - Avaliação de impacto.
-- Recomendações de segurança.
-
-[Consultar relatório SOC-INC-001](incident-reports/SOC-INC-001.md)
 
 ## 📊 13. Resultados obtidos
 
